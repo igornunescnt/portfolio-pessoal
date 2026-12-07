@@ -19,8 +19,8 @@
     --color-text-muted: #A4ADB0;
     --color-text-secondary: #C2CCCC;
 
-    --color-border: rgba(0, 229, 255, 0.18);
-    --color-border-hover: rgba(0, 229, 255, 0.75);
+    --color-border: rgba(168, 85, 247, 0.22);
+    --color-border-hover: rgba(217, 70, 239, 0.75);
 
     --transition-smooth: 0.3s ease;
 }
@@ -120,8 +120,8 @@ section:not(#hero) p {
 
 .site-header .logo img {
     display: block;
-    width: 44px;
-    height: 44px;
+    width: 60px;
+    height: 60px;
     object-fit: contain;
 }
 
@@ -247,7 +247,7 @@ section:not(#hero) p {
 
 #hero > div a:first-child:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 22px rgba(0, 229, 255, 0.18);
+    box-shadow: 0 6px 22px rgba(168, 85, 247, 0.18);
 }
 
 #hero > div a:last-child {
@@ -359,9 +359,9 @@ section:not(#hero) p {
 
 .skills-list span:hover {
     transform: translateY(-4px);
-    background: rgba(0, 229, 255, 0.09);
+    background: rgba(168, 85, 247, 0.10);
     border-color: var(--color-border-hover);
-    box-shadow: 0 5px 18px rgba(0, 229, 255, 0.08);
+    box-shadow: 0 5px 18px rgba(168, 85, 247, 0.10);
 }
 
 /* PROJETOS */
@@ -390,7 +390,7 @@ section:not(#hero) p {
 .project-card:hover {
     transform: translateY(-7px);
     border-color: var(--color-border-hover);
-    box-shadow: 0 10px 35px rgba(0, 229, 255, 0.10),
+    box-shadow: 0 10px 35px rgba(217, 70, 239, 0.12),
                 0 0 12px rgba(124, 58, 237, 0.12);
 }
 
@@ -402,7 +402,7 @@ section:not(#hero) p {
     height: 160px;
     margin-bottom: 12px;
     overflow: hidden;
-    background-color: #1D2225;
+    background-color: #211C28;
     border: 1px solid rgba(255, 255, 255, 0.06);
     border-radius: 8px;
     color: var(--color-text-muted);
@@ -447,10 +447,10 @@ section:not(#hero) p {
 
 .project-technologies span {
     padding: 6px 12px;
-    background-color: #30373C;
-    border: 1px solid rgba(0, 229, 255, 0.15);
+    background-color: #30283A;
+    border: 1px solid rgba(168, 85, 247, 0.20);
     border-radius: 20px;
-    color: #A8C2C3;
+    color: #D8C2E8;
     font-size: 0.8rem;
     font-weight: 600;
     transition: all var(--transition-smooth);
@@ -458,7 +458,7 @@ section:not(#hero) p {
 
 .project-technologies span:hover {
     transform: translateY(-3px);
-    background-color: rgba(0, 229, 255, 0.10);
+    background-color: rgba(217, 70, 239, 0.12);
     border-color: var(--color-primary);
 }
 
@@ -525,7 +525,7 @@ section:not(#hero) p {
     background: transparent;
     border-color: var(--color-primary);
     color: var(--color-primary);
-    box-shadow: 0 6px 22px rgba(0, 229, 255, 0.15);
+    box-shadow: 0 6px 22px rgba(168, 85, 247, 0.20);
 }
 
 /* RODAPÉ */
@@ -561,7 +561,12 @@ footer p {
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
-        padding: 18px 5%;
+        padding: 14px 5%;
+    }
+
+    .site-header .logo img {
+        width: 54px;
+        height: 54px;
     }
 
     .menu-toggle {
