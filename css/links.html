@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#181A1D">
+    <meta name="description" content="Encontre meus projetos, contato e empresa.">
+    <title>Ygor Nunes | Meus Links</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .links-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 48px 20px;
+        }
+
+        .links-container {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        .links-avatar {
+            width: 108px;
+            height: 108px;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            background: var(--color-primary-gradient);
+            color: white;
+            font-size: 2.5rem;
+            font-weight: 700;
+            box-shadow: 0 0 35px rgba(217, 70, 239, 0.2);
+        }
+
+        .links-container h1 {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+
+        .links-description {
+            color: var(--color-text-muted);
+            margin-bottom: 32px;
+        }
+
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-card {
+            display: block;
+            padding: 17px 22px;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            background: var(--color-surface);
+            color: var(--color-text);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--color-primary);
+            background: var(--color-primary-gradient);
+            color: white;
+            box-shadow: 0 8px 25px rgba(168, 85, 247, 0.2);
+        }
+
+        .links-footer {
+            margin-top: 36px;
+            color: var(--color-text-muted);
+            font-size: 0.85rem;
+        }
+
+        .links-footer a {
+            color: var(--color-primary);
+        }
+
+        @media (max-width: 480px) {
+            .links-container h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="links-page">
+        <div class="links-container">
+
+            <div class="links-avatar">YN</div>
+
+            <h1>Ygor Nunes</h1>
+
+            <p class="links-description">
+                Tecnologia, projetos e conexões.
+            </p>
+
+            <div class="links-list">
+
+                <a class="link-card"
+                   href="https://igornunescnt.github.io/portfolio-pessoal/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Meu portfólio
+                </a>
+
+                <a class="link-card"
+                   href="mailto:igornunescnt@gmail.com">
+                    Entre em contato por e-mail
+                </a>
+
+                <a class="link-card"
+                   href="https://www.dygitalize.com.br/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Dygitalize — Minha empresa
+                </a>
+
+            </div>
+
+            <footer class="links-footer">
+                <p>© 2026 Ygor Nunes</p>
+                <p>Desenvolvido com dedicação.</p>
+            </footer>
+
+        </div>
+    </main>
+
+</body>
+</html>
